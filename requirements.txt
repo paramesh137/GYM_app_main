@@ -1,0 +1,15 @@
+# Core web application
+Flask
+Flask-Cors
+python-dotenv
+
+# Backend integrations
+supabase
+razorpay
+schedule
+
+# Optional testing
+pytest
+httpcore
+httpx
+supabase
